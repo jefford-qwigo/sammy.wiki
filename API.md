@@ -8,12 +8,18 @@ a = API(StageName='dev',DefinitionUri='s3://your-bucket/your-swagger.yml',
 ```
 
 ## Updated Properties:
-* AutoPublishAlias: _String_
-* AutoPublishCodeSha256: _String_
-* DeploymentPreference: _DeploymentPreference_
-* EventInvokeConfig: _EventInvokeConfiguration_
-* FileSystemConfigs: _List_
-* InlineCode: _String_
-* PermissionsBoundary: _String_
-* ProvisionedConcurrencyConfig: _ProvisionedConcurrencyConfig_
-* VersionDescription: _String_
+* AccessLogSetting: _AccessLogSetting_
+* Auth: _ApiAuth_
+* BinaryMediaTypes: _List_
+* CanarySetting: _CanarySetting_
+* Cors: _String _| _CorsConfiguration_
+* Domain: _DomainConfiguration_
+* EndpointConfiguration: _EndpointConfiguration_
+* GatewayResponses: _Map_
+* MethodSettings: _MethodSettings_
+* MinimumCompressionSize: _Integer_
+* Models: _Map_
+* Name: _String_
+* OpenApiVersion: _String_
+* Tags: _Map_
+* TracingEnabled: _Boolean_

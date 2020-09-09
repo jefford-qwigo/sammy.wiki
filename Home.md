@@ -3,7 +3,7 @@ This wiki is about AWS SAM python library. Sammy is a Python library for generat
 # Sammy Property Reference
 * [API](https://github.com/jefford-qwigo/sammy/wiki/API)
 * [Function](https://github.com/jefford-qwigo/sammy/wiki/Function)
-* SimpleTable
+* [SimpleTable](https://github.com/jefford-qwigo/sammy/wiki/SimpleTable)
 
 
 ## Updated Classes
